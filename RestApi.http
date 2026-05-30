@@ -1,0 +1,43 @@
+@host = http://localhost:5080
+
+### List all products
+GET {{host}}/api/products
+
+### Get product by id
+GET {{host}}/api/products/1
+
+### Create product
+POST {{host}}/api/products
+Content-Type: application/json
+
+{
+  "name": "USB-C Hub",
+  "price": 320000,
+  "stock": 15
+}
+
+### Update product
+PUT {{host}}/api/products/1
+Content-Type: application/json
+
+{
+  "name": "Mechanical Keyboard (RGB)",
+  "price": 850000,
+  "stock": 30
+}
+
+### Delete product
+DELETE {{host}}/api/products/1
+
+### Health check
+GET {{host}}/health
+
+### Validation error example (negative price, empty name)
+POST {{host}}/api/products
+Content-Type: application/json
+
+{
+  "name": "",
+  "price": -5,
+  "stock": -1
+}

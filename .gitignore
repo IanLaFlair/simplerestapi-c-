@@ -1,0 +1,22 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+
+# Rider / VS / VS Code
+.vs/
+.idea/
+.vscode/
+
+# Environment / secrets — never commit connection strings
+.env
+*.env.local
+appsettings.*.Local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# local tooling
+.claude/
